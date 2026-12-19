@@ -10,6 +10,12 @@ const authConfig = {
 	baseURL: env.ORIGIN,
 	secret: env.BETTER_AUTH_SECRET,
 	emailAndPassword: { enabled: true },
+	account: {
+		accountLinking: {
+			enabled: true,
+			trustedProviders: ["sso"], 
+		},
+	},
 	plugins: [
 		genericOAuth({
 			config: [
